@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "668938874118",
+    "project_id": "inosuke-social",
+    "storage_bucket": "inosuke-social.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668938874118:android:6f9a358010e6c2b0fe0287",
+        "android_client_info": {
+          "package_name": "com.example.elostora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4efyj0s-yvIemIblxiZ_zlMSPLkmJ-Go"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
